@@ -1,0 +1,84 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* JUDUL */
+h1 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* KOTAK HASIL */
+#hasil {
+    background: white;
+    color: #333;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    font-size: 17px;
+    line-height: 2;
+    margin-bottom: 25px;
+    min-height: 100px;
+    border-top: 5px solid #00c9a7;
+}
+
+/* TOMBOL */
+button {
+    background: linear-gradient(135deg, #00c9a7, #00a6a6);
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,201,167,0.3);
+}
+
+/* HOVER */
+button:hover {
+    background: #008f83;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* KLIK */
+button:active {
+    transform: scale(0.96);
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 600px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    #hasil {
+        font-size: 15px;
+        padding: 20px;
+    }
+
+    button {
+        width: 100%;
+    }
+}

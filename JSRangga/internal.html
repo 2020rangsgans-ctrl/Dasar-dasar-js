@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Belajar Internal JavaScrip</title> 
+    </head>
+    <body>
+        <h1>Program Data Siswa</h1>
+        <p id="hasil">Data siswa akan ditampilkan do sini.</p>
+        <button onclick="tampilkanData()">Tampilkan Data</button>
+        <script>
+            // Membuat variabel
+            let sekolah = "SMK PPLG";
+            let kelas = "X PPLG";
+            let umur = "16";
+            let nilai = "100";
+            // Membuat function
+            function tampilkanData(){
+                // Percabangan untuk menentukan status
+                let status;
+                if (nilai >= 75) {
+                    status = "Lulus";
+                 }else{
+                    status = "Tidak Lulus";
+                 }
+            // Menampilkan data ke halaman HTML
+            document.getElementById("hasil").innerHTML = 
+            "Sekolah: " + sekolah + "<br>" +
+            "Kelas: " + kelas + "<br>" +
+
+            "Umur: " + umur + " tahun<br>" +
+            "Nilai: " + nilai + "<br>" +
+            "Status: " + status;
+                }
+        </script>
+    </body>
+</html>
